@@ -2,6 +2,17 @@ public class App {
   
   public static void printTriangle(Object[] arr) {
 
+    for (int i = 0; i < arr.length; i++) {
+      String outputString = "";
+
+      for (int j = 0; j <= i; j++) {
+        outputString = outputString + arr[j].toString();
+      }
+      System.out.println(outputString);
+
+    }
+    System.out.println();
+
  }
     
   public static void main(String args[]) {
